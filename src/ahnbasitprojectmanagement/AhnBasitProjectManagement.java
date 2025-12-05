@@ -17,7 +17,7 @@ public class AhnBasitProjectManagement extends javax.swing.JFrame {
         initComponents();
         System.out.println("HI");
         System.out.println("BYE");
-        weewyiti
+        System.out.println("YSEy");
     }
 
     /**
